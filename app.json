@@ -8,7 +8,8 @@
     "userInterfaceStyle": "light",
     "ios": {
       "supportsTablet": true,
-      "bundleIdentifier": "lk.pawtalky.care"
+      "bundleIdentifier": "lk.pawtalky.care",
+      "infoPlist": {}
     },
     "android": {
       "adaptiveIcon": {
@@ -47,6 +48,16 @@
       ],
       "expo-font"
     ],
-    "scheme": "pawtalkycare"
+    "scheme": "pawtalkycare",
+    "extra": {
+      "router": {
+        "asyncRoutes": {
+          "web": true
+        }
+      },
+      "eas": {
+        "projectId": "6dea5780-2d9b-4080-b7d2-ec7b12aa846b"
+      }
+    }
   }
 }
